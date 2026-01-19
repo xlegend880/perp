@@ -1,0 +1,54 @@
+
+> monad-exchange-indexer@0.1.0 dev /Users/fengzhixuan/Desktop/perpm-course/indexer
+> envio dev
+
+Invalid DB persisted state
+Running db migrations
+
+> generated@0.1.0 db-setup /Users/fengzhixuan/Desktop/perpm-course/indexer/generated
+> node -e 'require(`./src/db/Migrations.res.js`).runUpMigrations(true, true)'
+
+[14:05:25.336] INFO (24550): Initializing the indexer storage...
+
+[14:05:25.406] INFO (24550): No cache found to upload.
+
+[14:05:25.409] INFO (24550): Tracking tables in Hasura
+
+[14:05:25.644] INFO (24550): The indexer storage is ready. Starting indexing!
+
+Starting indexer
+npm warn Unknown env config "npm-globalconfig". This will stop working in the next major version of npm.
+npm warn Unknown env config "verify-deps-before-run". This will stop working in the next major version of npm.
+npm warn Unknown env config "_jsr-registry". This will stop working in the next major version of npm.
+
+> generated@0.1.0 start
+> ts-node src/Index.res.js
+
+[14:05:27.094] INFO (24580): Found existing indexer storage. Resuming indexing state...
+
+[14:05:27.107] INFO (24580): Successfully resumed indexing state! Continuing from the last checkpoint.
+    progress: {
+      "31337": -1
+    }
+
+[14:05:27.124] INFO (24580): Reorg threshold reached
+
+(node:24580) TimeoutNegativeWarning: -698.099345265422 is a negative number.
+Timeout duration was set to 1.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[15:24:16.140] WARN (24580): No new blocks detected within 20s. Polling will continue at a reduced rate. For better reliability, refer to our RPC fallback guide: https://docs.envio.dev/docs/HyperIndex/rpc-sync
+    chainId: 31337
+    currentBlockHeight: 3796
+
+[15:24:16.210] INFO (24580): New blocks successfully found.
+    chainId: 31337
+    currentBlockHeight: 3796
+    source: "RPC (127.0.0.1:8545)"
+    newBlockHeight: 3797
+
+Error: Failed cli execution
+
+Caused by:
+    0: Failed running start on the indexer
+    1: Indexer crashed. For more details see the error logs above the TUI. Can't find them? Restart the indexer with the 'TUI_OFF=true pnpm start' command.
+ ELIFECYCLE  Command failed with exit code 1.

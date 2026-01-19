@@ -1,0 +1,85 @@
+Generated ephemeral deployer key: 0xd355caf8514de1dccf6e3669fc0dcb98672abe9e468addf3b488b27af3a336c2
+启动 anvil (chain-id=31337, port=8545)...
+anvil PID: 24228 (日志: /Users/fengzhixuan/Desktop/perpm-course/output/logs/anvil.log)
+等待 anvil 就绪...
+Funding ephemeral deployer key...
+开始部署 (USE_MOCK_PYTH=true, MOCK_PRICE=2000, MOCK_EXPO=0)...
+Compiling 34 files with Solc 0.8.20
+Solc 0.8.20 finished in 607.54ms
+Compiler run successful with warnings:
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/modules/FundingModule.sol:57:29:
+   |
+57 |     function _unrealizedPnl(Position memory p) internal view returns (int256) {
+   |                             ^^^^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/modules/LiquidationModule.sol:14:27:
+   |
+14 |     function canLiquidate(address trader) public view virtual returns (bool) {
+   |                           ^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/modules/LiquidationModule.sol:32:33:
+   |
+32 |     function _clearTraderOrders(address trader) internal returns (uint256 freedLocked) {
+   |                                 ^^^^^^^^^^^^^^
+
+Warning (5667): Unused function parameter. Remove or comment out the variable name to silence this warning.
+  --> src/modules/LiquidationModule.sol:42:44:
+   |
+42 |     function _removeOrders(uint256 headId, address trader) internal returns (uint256 newHead) {
+   |                                            ^^^^^^^^^^^^^^
+
+Warning (2018): Function state mutability can be restricted to pure
+  --> src/modules/FundingModule.sol:57:5:
+   |
+57 |     function _unrealizedPnl(Position memory p) internal view returns (int256) {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to pure
+  --> src/modules/LiquidationModule.sol:32:5:
+   |
+32 |     function _clearTraderOrders(address trader) internal returns (uint256 freedLocked) {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to pure
+  --> src/modules/LiquidationModule.sol:42:5:
+   |
+42 |     function _removeOrders(uint256 headId, address trader) internal returns (uint256 newHead) {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Script ran successfully.
+
+== Logs ==
+  Exchange deployed 0xac57F30Bd482D39157e9b46C39053cf10C70F67d
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 31337
+
+Estimated gas price: 1.67005586 gwei
+
+Estimated total gas used for script: 3083272
+
+Estimated amount required: 0.00514923647157392 ETH
+
+==========================
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Transactions saved to: /Users/fengzhixuan/Desktop/perpm-course/contract/broadcast/DeployExchange.s.sol/31337/run-latest.json
+
+Sensitive values saved to: /Users/fengzhixuan/Desktop/perpm-course/contract/cache/DeployExchange.s.sol/31337/run-latest.json
+
+已写入 frontend/.env.local (exchange=0xac57f30bd482d39157e9b46c39053cf10c70f67d, deploy_block=4)
+Granting OPERATOR_ROLE to Alice...
+已生成 ABI 到 frontend/onchain/ExchangeABI.ts
+已更新 indexer/config.yaml (exchange=0xac57f30bd482d39157e9b46c39053cf10c70f67d)
+部署完成。anvil 继续运行，按 Ctrl+C 退出。
+/Users/fengzhixuan/Desktop/perpm-course/scripts/run-anvil-deploy.sh: line 137: 24228 Killed: 9               anvil --host 0.0.0.0 --chain-id "$CHAIN_ID" --port "$PORT" --block-time 1 >> "$LOG_FILE" 2>&1  (wd: ~/Desktop/perpm-course)

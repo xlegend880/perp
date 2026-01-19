@@ -1,0 +1,42 @@
+
+> monad-exchange-indexer@0.1.0 start /Users/fengzhixuan/Desktop/perpm-course/indexer
+> envio start
+
+npm warn Unknown env config "npm-globalconfig". This will stop working in the next major version of npm.
+npm warn Unknown env config "verify-deps-before-run". This will stop working in the next major version of npm.
+npm warn Unknown env config "_jsr-registry". This will stop working in the next major version of npm.
+
+> generated@0.1.0 start
+> ts-node src/Index.res.js
+
+/Users/fengzhixuan/Desktop/perpm-course/indexer/generated/node_modules/.pnpm/yoga-layout-prebuilt@1.10.0/node_modules/yoga-layout-prebuilt/yoga-layout/build/Release/nbind.js:53
+        throw ex;
+        ^
+
+Error: listen EADDRINUSE: address already in use :::9898
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (/Users/fengzhixuan/Desktop/perpm-course/indexer/generated/node_modules/.pnpm/express@4.19.2/node_modules/express/lib/application.js:635:24)
+    at startServer (/Users/fengzhixuan/Desktop/perpm-course/indexer/generated/src/Index.res.js:111:7)
+    at main (/Users/fengzhixuan/Desktop/perpm-course/indexer/generated/src/Index.res.js:189:5)
+    at Object.<anonymous> (/Users/fengzhixuan/Desktop/perpm-course/indexer/generated/src/Index.res.js:266:1)
+    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at node:internal/modules/cjs/loader:1893:10
+    at Object.require.extensions.<computed> [as .js] (/Users/fengzhixuan/Desktop/perpm-course/indexer/generated/node_modules/.pnpm/ts-node@10.9.1_@types+node@18.15.13_typescript@5.9.3/node_modules/ts-node/src/index.ts:1608:43)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1976:8)
+    at processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 9898
+}
+
+Node.js v24.12.0
+Error: Failed cli execution
+
+Caused by:
+    Indexer crashed. For more details see the error logs above the TUI. Can't find them? Restart the indexer with the 'TUI_OFF=true pnpm start' command.
+ ELIFECYCLE  Command failed with exit code 1.

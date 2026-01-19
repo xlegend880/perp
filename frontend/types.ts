@@ -35,10 +35,11 @@ export enum OrderType {
   LIMIT = 'Limit'
 }
 
-export interface PositionSnapshot {
+export type PositionSnapshot = {
   size: bigint;
   entryPrice: bigint;
-}
+};
+
 
 export interface DisplayPosition {
   symbol: string;

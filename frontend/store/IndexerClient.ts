@@ -66,7 +66,10 @@ export const GET_POSITIONS = `
 
 export const GET_OPEN_ORDERS = `
   query GetOpenOrders($trader: String!) {
-    Order(where: { trader: { _eq: $trader }, amount: { _gt: 0 } }, order_by: { id: desc }) {
+    Order(
+      where: { trader: { _eq: $trader }, status: { _eq: "OPEN" } }
+      order_by: { timestamp: desc }
+    ) {
       id
       trader
       isBuy
@@ -74,9 +77,11 @@ export const GET_OPEN_ORDERS = `
       amount
       initialAmount
       timestamp
+      status
     }
   }
 `;
+
 
 // Day 5: 查询用户的成交历史（作为 buyer 或 seller）
 export const GET_MY_TRADES = `
